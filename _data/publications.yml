@@ -32,6 +32,8 @@
   metrics_detail: "IF 20.4, Rank Q1 (Computer Science, Artificial Intelligence: 98.3, Engineering, Electrical & Electronic: 99.1)"
   doi: "https://doi.org/10.1109/TPAMI.2026.3721159"
   code: "https://github.com/aalmodovares/kacgm"
+  scholar: "https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:O3NaXMp0MMsC"
+  pdf: "../files/2026-tpami.pdf"
 
 - title: "Real-time sonar simulation for UUVs using rasterization and omnidirectional screen space reflections"
   authors: "Ortiz-Toro, C. A., Saldaña-Esteban, R., Parras, J., & Gutiérrez, A."
@@ -43,6 +45,7 @@
   metrics_year: 2025
   metrics_detail: "IF 5.1, Rank Q1 (Oceanography: 90.3, Engineering, Ocean: 75.0)"
   doi: "https://doi.org/10.1016/j.apor.2026.105276"
+  scholar: "https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:70eg2SAEIzsC"
   pdf: "../files/2026-aor.pdf"
 
 - title: "Novel oxygenscan parameters differentiate unique hemolytic and inflammatory profiles associated with sickle cell disease genotypes"
