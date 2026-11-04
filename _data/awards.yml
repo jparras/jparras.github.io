@@ -111,6 +111,14 @@
 
 # ── Supervised student awards ─────────────────────────────────────────────────
 # Awards won by supervised students, attributable to mentoring activity.
+- name: "Academic Excellence Award for PhD Students"
+  short_name: "Academic Excellence Award (supervised)"
+  result: winner
+  year: 2026
+  awarded_by: "Universidad Politécnica de Madrid"
+  category: thesis
+  type: "supervised"
+  description: "Awarded to a supervised PhD student who has demonstrated exceptional academic performance."
 
 - name: "Premio Luis Felipe Torrente de Divulgación sobre Medicina y Salud"
   short_name: "Torrente Outreach Award"

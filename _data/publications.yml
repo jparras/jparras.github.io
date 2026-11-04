@@ -21,6 +21,18 @@
 # =============================================================================
 
 # ── 2026 ─────────────────────────────────────────────────────────────────────
+- title: "Leveraging biased FedSDS as a federated learning strategy for research on non-IID multi-disorder studies"
+  authors: "Casadei, F., A Apellániz, P., Carota, L., Asti, G., Della Porta, M. G., Parras, J., Giamperini, E., & Castellani, G."
+  year: 2026
+  type: journal
+  quartile: Q1
+  journal: "Scientific Reports"
+  impact_factor: 4.9
+  metrics_year: 2025
+  metrics_detail: "IF 4.9, Rank Q1 (Multidisciplinary Sciences: 85.4)"
+  doi: "https://doi.org/10.1038/s41598-026-76112-9"
+  scholar: "https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:2P1L_qKh6hAC"
+
 - title: "Kolmogorov-Arnold causal generative models"
   authors: "Almodóvar, A., Elizo, M., Apellániz, P. A., Zazo, S., & Parras, J."
   year: 2026
@@ -98,6 +110,7 @@
   metrics_year: 2025
   metrics_detail: "IF 11.1, Rank Q1 (89.8 in Electrochemistry, 86.6 in Energy & Fuels, 85.9 in Materials Science: Multidisciplinary)"
   doi: "https://doi.org/10.1002/bte2.70122"
+  scholar: "https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:ns9cj8rnVeAC"
   pdf: "../files/2026-be.pdf"
 
 - title: "Attentive Neural Processes for Fast Trajectory Prediction in Underwater Acoustic Networks"
