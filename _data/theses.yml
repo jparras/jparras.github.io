@@ -21,12 +21,14 @@
   url: "https://doi.org/10.20868/UPM.thesis.88681"
   note: "Awarded Accésit in the Best PhD Thesis in International cooperation for sustainable Human Development (2025, UPM) and Academic Excellence Award (2026, UPM)"
   led_to_pub: true
+  codirected: false
 
 - type: phd
   student: "Alejandro Almodóvar"
   title: "Deep Learning Methods for Trustworthy Causal Inference from Observational Data with Applications in Healthcare"
   year: 2026
   led_to_pub: true
+  codirected: false
 
 # NOTE: Several additional PhD theses are currently in progress.
 # Add entries below as defences are completed.
@@ -47,108 +49,126 @@
   title: "Equilibrium Selection and Model Predictive Control for Autonomous Vehicles at Uncontrolled Intersections"     # ← fill in
   year: 2026    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: master
   student: "Claudia Rodríguez Coromina"   # ← fill in
   title: "Implementación y validación de modelos generativos causales interpretables para la estimación de efectos de tratamiento"     # ← fill in
   year: 2026    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: master
   student: "Clara Pinilla Nicolás"   # ← fill in
   title: "Development and Evaluation of Generative Modeling Techniques for Synthetic Control Arm Construction in Clinical Trials"     # ← fill in
   year: 2025    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: master
   student: "Alba María Molero Pérez"   # ← fill in
   title: "Development and Implementation of an End-to-End Causal Inference Workflow Integrating Large Language and Causal Generative Models"     # ← fill in
   year: 2025    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: master
   student: "Borja Vilallonga Tejela"   # ← fill in
   title: "Design and Implementation of a Neural Network-Based System for Ship Trajectory Estimation Using Magnetic Sensor Data"     # ← fill in
   year: 2025    # ← fill in
   led_to_pub: true
+  codirected: true
 
 - type: master
   student: "Alba Garrido López"   # ← fill in
   title: "Design and Implementation of Variational Autoencoders for Multimodal Survival Analysis in Medical Data"     # ← fill in
   year: 2025    # ← fill in
   led_to_pub: true
+  codirected: true
 
 - type: master
   student: "Yanis Halil"   # ← fill in
   title: "Analysis and exploration of the Impact of Sample Size on Survival Analysis"     # ← fill in
   year: 2024    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: master
   student: "Javier Frade González"   # ← fill in
   title: "Design and implementation of Machine Learning Classification of Food Contaminant in Packaged Food using Microwave Detection"     # ← fill in
   year: 2023    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: master
   student: "Javier Matas Pose"   # ← fill in
   title: "Development and Implementation of a Financial Market Simulation Environment applied to Investment Policy Formation using Deep Reinforcement Learning"     # ← fill in
   year: 2023    # ← fill in
   led_to_pub: false
+  codirected: false
 
 - type: master
   student: "Ana Jiménez Bejarano"   # ← fill in
   title: "Analysis of explainable methods for graph completion based on rules"     # ← fill in
   year: 2022    # ← fill in
   led_to_pub: true
+  codirected: true
 
 - type: master
   student: "Jose María Sanz Nogales"   # ← fill in
   title: "Design and implementation of a reinforcement learning and evolutionary game theory targeted therapy to fight cancer"     # ← fill in
   year: 2022    # ← fill in
   led_to_pub: true
+  codirected: false
 
 - type: master
   student: "Pablo Barreno Recio"
   title: "Design and implementation of an efficient navigation system for autonomous underwater vehicles"
   year: 2022
   led_to_pub: true
+  codirected: false
 
 - type: master
   student: "Miguel Rodríguez Millán"
   title: "Development and analysis of a Deep Neural Network model for quantifying non-coding DNA functions"
   year: 2021
   led_to_pub: false
+  codirected: false
 
 - type: master
   student: "Mar Lahoz Navarro"
   title: "Design and implementation of deep learning models for applications in vehicle safety"
   year: 2021
   led_to_pub: true
+  codirected: false
 
 - type: master
   student: "Samuel García Ballesteros"
   title: "Analysis and comparison of methods for denoising single-cell RNA sequences based on autoencoders"
   year: 2021
   led_to_pub: false
+  codirected: false
 
 - type: master
   student: "David Algarra Medina"
   title: "Design and implementation of optimal spectrum assignment for cognitive users with reinforcement learning"
   year: 2021
   led_to_pub: false
+  codirected: false
 
 - type: master
   student: "Mar Lahoz Navarro"
   title: "Design and implementation of a self-navigation underwater system through Reinforcement Learning"
   year: 2020
   led_to_pub: false
+  codirected: false
 
 - type: master
   student: "Daniel Tapia Martínez"
   title: "Design and Implementation of an Autonomous Navigation System using Deep Reinforcement Learning"
   year: 2019
   led_to_pub: true
+  codirected: false
 
 - type: master
   student: "David Baldazo Escriña"
@@ -156,12 +176,14 @@
   year: 2019
   note: "Awarded Best Master's Thesis in the Remón y Zarco del Valle awards (2019, Cátedra CESEDEN-UPM)"
   led_to_pub: true
+  codirected: false
 
 - type: master
   student: "Íñigo Peletier Ribera"
   title: "Design and Implementation of a Decentralized Satellite Image Forgery Detection System"
   year: 2019
   led_to_pub: false
+  codirected: false
 
 
 # ── Bachelor's theses ─────────────────────────────────────────────────────────
@@ -171,9 +193,11 @@
   title: "Implementación de técnicas de inferencia causal basadas en redes neuronales para la estimación de efectos de tratamientos"     # ← fill in
   year: 2025    # ← fill in
   led_to_pub: false
+  codirected: true
 
 - type: bachelor
   student: "Diego López Rodrigo"   # ← fill in
   title: "Análisis e implementación de sistemas de comunicaciones mediante Autoencoders profundos"     # ← fill in
   year: 2020    # ← fill in
   led_to_pub: false
+  codirected: false

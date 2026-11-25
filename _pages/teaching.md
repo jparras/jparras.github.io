@@ -184,6 +184,7 @@ author_profile: true
 .badge-active     { background: #eef7ee; color: #2a5a2a; }
 .badge-phd        { background: #0d2b5e; color: #fff; }
 .badge-note       { background: #fff3f0; color: #b03a2e; border: 1px solid #f5c0b8; }
+.badge-codirected  { background: #eaf2ff; color: #234a7c; }
 
 @media (max-width: 640px) {
   .metrics-bar    { grid-template-columns: repeat(3, 1fr); }
@@ -296,6 +297,7 @@ author_profile: true
         {% endif %}
         <div class="badge-row">
           <span class="badge badge-phd">PhD</span>
+          {% if thesis.codirected %}<span class="badge badge-codirected">Co-directed</span>{% endif %}
           {% if thesis.note %}<span class="badge badge-note">{{ thesis.note }}</span>{% endif %}
         </div>
       </div>
@@ -345,6 +347,7 @@ author_profile: true
         <div class="badge-row">
           <span class="badge badge-grad">Master</span>
           {% if thesis.led_to_pub %}<span class="badge badge-active">Led to publication</span>{% endif %}
+          {% if thesis.codirected %}<span class="badge badge-codirected">Co-directed</span>{% endif %}
           {% if thesis.note %}<span class="badge badge-note">{{ thesis.note }}</span>{% endif %}
         </div>
       </div>
@@ -386,6 +389,7 @@ author_profile: true
         <div class="badge-row">
           <span class="badge badge-undergrad">Bachelor</span>
           {% if thesis.led_to_pub %}<span class="badge badge-active">Led to publication</span>{% endif %}
+          {% if thesis.codirected %}<span class="badge badge-codirected">Co-directed</span>{% endif %}
           {% if thesis.note %}<span class="badge badge-note">{{ thesis.note }}</span>{% endif %}
         </div>
       </div>

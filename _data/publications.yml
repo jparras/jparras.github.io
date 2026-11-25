@@ -21,6 +21,15 @@
 # =============================================================================
 
 # ── 2026 ─────────────────────────────────────────────────────────────────────
+- title: "A Natural Language Interface for Autonomous Multi-Robot Coordination in Water Surface Simulations"
+  authors: "Gidwani, S., Toro, C. A. O., Haldy, R., Parras, J., & Gutiérrez, Á."
+  year: 2026
+  type: conference
+  venue: "2026 17th APCA International Conference on Automatic Control and Soft Computing (CONTROLO)"
+  doi: "https://doi.org/10.1109/CONTROLO67943.2026.11772150"
+  scholar: "https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:M05iB0D1s5AC"
+  pdf: "../files/2026-controlo.pdf"
+
 - title: "Leveraging biased FedSDS as a federated learning strategy for research on non-IID multi-disorder studies"
   authors: "Casadei, F., A Apellániz, P., Carota, L., Asti, G., Della Porta, M. G., Parras, J., Giamperini, E., & Castellani, G."
   year: 2026
