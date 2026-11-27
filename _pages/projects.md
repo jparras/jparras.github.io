@@ -212,6 +212,51 @@ author_profile: true
 .badge-active     { background: #eef7ee; color: #2a5a2a; }
 .badge-area       { background: #e8f0fb; color: #1a3a70; }
 
+.proj-publications {
+  margin-top: 0.45rem;
+}
+
+.proj-publications summary {
+  display: inline-block;
+  background: #e8f0fb;
+  color: #1a3a70;
+  cursor: pointer;
+}
+
+.proj-publications summary::before {
+  content: "+ ";
+}
+
+.proj-publications[open] summary::before {
+  content: "- ";
+}
+
+.proj-publications summary:focus-visible {
+  outline: 2px solid #0d2b5e;
+  outline-offset: 2px;
+}
+
+.proj-publications ul {
+  margin: 0.6rem 0 0;
+  padding-left: 1.3rem;
+}
+
+.proj-publications li {
+  margin-bottom: 0.5rem;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.proj-publications .pub-doi {
+  display: block;
+}
+
+.proj-publications .no-publications {
+  margin: 0.6rem 0 0;
+  font-size: 0.78rem;
+  color: #666;
+}
 .proj-empty {
   display: none;
   text-align: center;
@@ -353,6 +398,33 @@ author_profile: true
           <span class="badge badge-area">{{ a }}</span>
         {% endfor %}
       </div>
+      {% assign project_key = proj.publication_id | default: proj.acronym | downcase %}
+      {% assign publication_count = 0 %}
+      {% capture publication_items %}
+        {% for pub in site.data.publications %}
+          {% if pub.projects contains project_key %}
+            {% assign publication_count = publication_count | plus: 1 %}
+            <li>
+              {{ pub.title | escape }}
+              {% if pub.doi and pub.doi != "" %}
+                <a class="pub-doi" href="{{ pub.doi | escape }}" target="_blank" rel="noopener noreferrer">DOI: {{ pub.doi | escape }}</a>
+              {% else %}
+                <span class="pub-doi">DOI not available</span>
+              {% endif %}
+            </li>
+          {% endif %}
+        {% endfor %}
+      {% endcapture %}
+      <details class="proj-publications">
+        <summary class="badge">
+          {{ publication_count }} publication{% unless publication_count == 1 %}s{% endunless %}
+        </summary>
+        {% if publication_count > 0 %}
+          <ul>{{ publication_items }}</ul>
+        {% else %}
+          <p class="no-publications">No publications assigned to this project.</p>
+        {% endif %}
+      </details>
     </div>
   </div>
 {% endfor %}
@@ -406,6 +478,33 @@ author_profile: true
           <span class="badge badge-area">{{ a }}</span>
         {% endfor %}
       </div>
+      {% assign project_key = proj.publication_id | default: proj.acronym | downcase %}
+      {% assign publication_count = 0 %}
+      {% capture publication_items %}
+        {% for pub in site.data.publications %}
+          {% if pub.projects contains project_key %}
+            {% assign publication_count = publication_count | plus: 1 %}
+            <li>
+              {{ pub.title | escape }}
+              {% if pub.doi and pub.doi != "" %}
+                <a class="pub-doi" href="{{ pub.doi | escape }}" target="_blank" rel="noopener noreferrer">DOI: {{ pub.doi | escape }}</a>
+              {% else %}
+                <span class="pub-doi">DOI not available</span>
+              {% endif %}
+            </li>
+          {% endif %}
+        {% endfor %}
+      {% endcapture %}
+      <details class="proj-publications">
+        <summary class="badge">
+          {{ publication_count }} publication{% unless publication_count == 1 %}s{% endunless %}
+        </summary>
+        {% if publication_count > 0 %}
+          <ul>{{ publication_items }}</ul>
+        {% else %}
+          <p class="no-publications">No publications assigned to this project.</p>
+        {% endif %}
+      </details>
     </div>
   </div>
 {% endfor %}

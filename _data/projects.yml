@@ -21,6 +21,7 @@
 
 - name: "SYNTHIA: Synthetic data generation framework for integrated validation of use cases and AI healthcare applications"
   acronym: SYNTHIA
+  publication_id: synthia
   funding_type: european
   role: PI
   area: [healthcare]
@@ -32,6 +33,7 @@
 
 - name: "REPO4EU: Precision drug REPurpOsing For EUrope and the world"
   acronym: REPO4EU
+  publication_id: repo4eu
   funding_type: european
   role: PI
   area: [healthcare]
@@ -43,6 +45,7 @@
 
 - name: "SYNTHEMA: Synthetic generation of hematological data over federated computing frameworks"
   acronym: SYNTHEMA
+  publication_id: synthema
   funding_type: european
   role: PI
   area: [healthcare]
@@ -54,6 +57,7 @@
 
 - name: "SMAUG: Smart Maritime and Underwater Guardian"
   acronym: SMAUG
+  publication_id: smaug
   funding_type: european
   role: researcher
   area: [navigation, communications]
@@ -64,6 +68,7 @@
 
 - name: "GENOMED4ALL: Genomics and Personalized Medicine for all though Artificial Intelligence in Haematological Diseases"
   acronym: GENOMED4ALL
+  publication_id: genomed4all
   funding_type: european
   role: researcher
   area: [healthcare]
@@ -77,6 +82,7 @@
 
 - name: "NEMO4EX-AI: Heterogeneous underwater networks for collaborative, dynamic, and cost-effective exploration"
   acronym: NEMO4EX-AI
+  publication_id: nemo4ex
   funding_type: national
   role: PI
   area: [navigation, communications]
@@ -88,6 +94,7 @@
 
 - name: "NAUTILUS: Comportamientos colectivos y autónomos de AUVs"
   acronym: NAUTILUS
+  publication_id: nautilus
   funding_type: national
   role: researcher
   area: [navigation, communications]
@@ -97,6 +104,7 @@
 
 - name: "HERAKLES: Controlando las redes de comunicaciones electromagnéticas submarinas mediante despliegues autocontrolables"
   acronym: HERAKLES
+  publication_id: herakles
   funding_type: national
   role: researcher
   area: [navigation, communications]
@@ -106,6 +114,7 @@
 
 - name: "UNDERWORLD: Radiocomunicaciones Optimizadas Submarinas usando Dispositivos Repetidores para Aplicaciones de Monitorización"
   acronym: UNDERWORLD
+  publication_id: underworld
   funding_type: national
   role: researcher
   area: [navigation, communications]
