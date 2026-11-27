@@ -415,16 +415,14 @@ author_profile: true
           {% endif %}
         {% endfor %}
       {% endcapture %}
-      <details class="proj-publications">
-        <summary class="badge">
-          {{ publication_count }} publication{% unless publication_count == 1 %}s{% endunless %}
-        </summary>
-        {% if publication_count > 0 %}
+      {% if publication_count > 0 %}
+        <details class="proj-publications">
+          <summary class="badge">
+            {{ publication_count }} publication{% unless publication_count == 1 %}s{% endunless %}
+          </summary>
           <ul>{{ publication_items }}</ul>
-        {% else %}
-          <p class="no-publications">No publications assigned to this project.</p>
-        {% endif %}
-      </details>
+        </details>
+      {% endif %}
     </div>
   </div>
 {% endfor %}
@@ -495,16 +493,14 @@ author_profile: true
           {% endif %}
         {% endfor %}
       {% endcapture %}
-      <details class="proj-publications">
-        <summary class="badge">
-          {{ publication_count }} publication{% unless publication_count == 1 %}s{% endunless %}
-        </summary>
-        {% if publication_count > 0 %}
+      {% if publication_count > 0 %}
+        <details class="proj-publications">
+          <summary class="badge">
+            {{ publication_count }} publication{% unless publication_count == 1 %}s{% endunless %}
+          </summary>
           <ul>{{ publication_items }}</ul>
-        {% else %}
-          <p class="no-publications">No publications assigned to this project.</p>
-        {% endif %}
-      </details>
+        </details>
+      {% endif %}
     </div>
   </div>
 {% endfor %}
