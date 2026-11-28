@@ -52,7 +52,7 @@
   doi: "https://doi.org/10.3030/101095530"
   year_start: 2022
   year_end: 2026
-  active: true
+  active: false
   description: "Federated learning and synthetic data generation to enable AI research on rare haematological diseases across European hospitals."
 
 - name: "SMAUG: Smart Maritime and Underwater Guardian"
@@ -64,7 +64,7 @@
   doi: "https://doi.org/10.3030/101121129"
   year_start: 2023
   year_end: 2026
-  active: true
+  active: false
 
 - name: "GENOMED4ALL: Genomics and Personalized Medicine for all though Artificial Intelligence in Haematological Diseases"
   acronym: GENOMED4ALL

@@ -110,6 +110,7 @@
   doi: "https://doi.org/10.1002/bte2.70122"
   scholar: "https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:ns9cj8rnVeAC"
   pdf: "../files/2026-be.pdf"
+  projects: ["nevora"]
 
 - title: "Attentive Neural Processes for Fast Trajectory Prediction in Underwater Acoustic Networks"
   authors: "Fernández Salvador, F., Parras, J., & Zazo, S."
