@@ -3,6 +3,19 @@
 # =============================================================================
 
 # ── 2026 ─────────────────────────────────────────────────────────────────────
+- title: "Censoring-aware deep learning for patient-level causal survival analysis in medical data"
+  authors: "Almodóvar, A., Elizo, M., Benoit-Perejón, J. Z., Garrido, A., Apellániz, P. A., Zazo, S., & Parras, J."
+  year: 2026
+  type: journal
+  quartile: Q1
+  journal: "Artificial Intelligence in Medicine"
+  impact_factor: 7.8
+  metrics_year: 2025
+  metrics_detail: "IF 7.8, Rank Q1 (Computer Science, Artificial Intelligence: 83.1, Engineering, Biomedical: 85.0, Medical informatics: 91.7)"
+  doi: "https://doi.org/10.1016/j.artmed.2026.103585"
+  code: "https://github.com/aalmodovares/survival_potential_outcomes"
+  projects: ["synthema"]
+
 - title: "A Natural Language Interface for Autonomous Multi-Robot Coordination in Water Surface Simulations"
   authors: "Gidwani, S., Toro, C. A. O., Haldy, R., Parras, J., & Gutiérrez, Á."
   year: 2026

@@ -69,6 +69,7 @@
   student: "Alba María Molero Pérez"   # ← fill in
   title: "Development and Implementation of an End-to-End Causal Inference Workflow Integrating Large Language and Causal Generative Models"     # ← fill in
   year: 2025    # ← fill in
+  url: "https://oa.upm.es/94628/"
   led_to_pub: false
   codirected: true
 
@@ -83,6 +84,7 @@
   student: "Alba Garrido López"   # ← fill in
   title: "Design and Implementation of Variational Autoencoders for Multimodal Survival Analysis in Medical Data"     # ← fill in
   year: 2025    # ← fill in
+  url: "https://oa.upm.es/88067/"
   led_to_pub: true
   codirected: true
 
@@ -111,6 +113,7 @@
   student: "Ana Jiménez Bejarano"   # ← fill in
   title: "Analysis of explainable methods for graph completion based on rules"     # ← fill in
   year: 2022    # ← fill in
+  uel: "https://oa.upm.es/72967/"
   led_to_pub: true
   codirected: true
 
@@ -174,6 +177,7 @@
   student: "David Baldazo Escriña"
   title: "Analysis and Implementation of Multiagent Deep Reinforcement Learning Algorithms for Natural Disaster Monitoring with Swarms of Drones"
   year: 2019
+  url: "https://oa.upm.es/56866/"
   note: "Awarded Best Master's Thesis in the Remón y Zarco del Valle awards (2019, Cátedra CESEDEN-UPM)"
   led_to_pub: true
   codirected: false
@@ -192,6 +196,7 @@
   student: "Francisco Javier Gómez Fernández-Getino"   # ← fill in
   title: "Implementación de técnicas de inferencia causal basadas en redes neuronales para la estimación de efectos de tratamientos"     # ← fill in
   year: 2025    # ← fill in
+  url: "https://oa.upm.es/89987/"
   led_to_pub: false
   codirected: true
 
